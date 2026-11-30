@@ -288,7 +288,9 @@ $$
 \[
 Lower\ Bound = Q1 - 1.5 \times IQR
 \]
+$$
 
+$$
 \[
 Upper\ Bound = Q3 + 1.5 \times IQR
 \]
