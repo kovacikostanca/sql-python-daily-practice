@@ -1,6 +1,6 @@
 # Lesson 05: Python - Descriptive Statistics, Distributions & Standard Error
 
-## 🎯 Learning Objectives
+## Learning Objectives
 
 In this lesson, you will learn how to use descriptive statistics to understand datasets, analyze distributions, measure variability, and interpret the standard error.
 
@@ -1142,7 +1142,7 @@ SE = \frac{s}{\sqrt{n}}
 
 ---
 
-# 17. Lesson Completion Checklist
+# Lesson Completion Checklist
 
 Before moving to the next lesson, make sure you can:
 
@@ -1166,7 +1166,7 @@ Before moving to the next lesson, make sure you can:
 
 ---
 
-# 18. What You Should Know as a Data Analyst
+# What You Should Know as a Data Professional
 
 Descriptive statistics are not just mathematical calculations.
 
