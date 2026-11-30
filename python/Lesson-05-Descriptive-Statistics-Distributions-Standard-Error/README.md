@@ -1124,33 +1124,43 @@ Your report should be understandable to someone who does not know Python or stat
 
 **Mean**
 
+$$
 \[
 \bar{x} = \frac{\sum x_i}{n}
 \]
+$$
 
 **Range**
 
+$$
 \[
 Range = Max - Min
 \]
+$$
 
 **Interquartile Range**
 
+$$
 \[
 IQR = Q3 - Q1
 \]
+$$
 
 **Standard Error of the Mean**
 
+$$
 \[
 SE = \frac{s}{\sqrt{n}}
 \]
+$$
 
 **95% Confidence Interval for the Mean**
 
+$$
 \[
 \bar{x} \pm t^* \times SE
 \]
+$$
 
 ---
 
