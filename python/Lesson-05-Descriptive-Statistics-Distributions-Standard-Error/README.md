@@ -284,6 +284,7 @@ The IQR is useful for detecting potential outliers.
 
 The standard IQR rule defines:
 
+$$
 \[
 Lower\ Bound = Q1 - 1.5 \times IQR
 \]
@@ -291,6 +292,7 @@ Lower\ Bound = Q1 - 1.5 \times IQR
 \[
 Upper\ Bound = Q3 + 1.5 \times IQR
 \]
+$$
 
 ```python
 lower_bound = q1 - 1.5 * iqr
