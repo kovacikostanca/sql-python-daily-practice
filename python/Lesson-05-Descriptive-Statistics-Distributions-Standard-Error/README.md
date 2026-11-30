@@ -88,9 +88,11 @@ The mean is the arithmetic average.
 
 Formula:
 
+$$
 \[
 \text{Mean} = \frac{\sum x_i}{n}
 \]
+$$
 
 In Python:
 
