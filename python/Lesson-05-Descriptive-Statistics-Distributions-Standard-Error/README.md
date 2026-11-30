@@ -548,9 +548,11 @@ Standard error measures the estimated variability of a statistic across repeated
 
 For the sample mean:
 
+$$
 \[
 SE = \frac{s}{\sqrt{n}}
 \]
+$$
 
 Where:
 
@@ -589,9 +591,11 @@ for n in [10, 25, 50, 100, 500, 1000]:
 
 The relationship is:
 
+$$
 \[
 SE \propto \frac{1}{\sqrt{n}}
 \]
+$$
 
 If the sample size increases by a factor of four, the standard error is reduced by half, assuming the standard deviation remains the same.
 
@@ -605,15 +609,17 @@ A confidence interval provides a range of plausible values for a population para
 
 For a mean, a common interval is:
 
+$$
 \[
 \bar{x} \pm t^* \times SE
 \]
+$$
 
 Where:
 
-- \(\bar{x}\) = sample mean
-- \(t^*\) = critical value from the t-distribution
-- \(SE\) = standard error
+- $$\(\bar{x}\)$$ = sample mean
+- $$\(t^*\)$$ = critical value from the t-distribution
+- $$\(SE\)$$ = standard error
 
 ### Calculate a 95% confidence interval
 
