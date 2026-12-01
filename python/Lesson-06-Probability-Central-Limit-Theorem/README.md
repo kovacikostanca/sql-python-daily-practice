@@ -207,21 +207,21 @@ Two products are selected without replacement.
 
 The probability of selecting a red product first is:
 
-\[
+$$\
 P(R_1)=\frac{3}{5}
-\]
+\$$
 
 If the first product was red, only 2 red products remain out of 4:
 
-\[
+$$\
 P(R_2|R_1)=\frac{2}{4}
-\]
+\$$
 
 Therefore:
 
-\[
+$$\
 P(R_1\cap R_2)=\frac{3}{5}\times\frac{2}{4}=0.30
-\]
+\$$
 
 The second probability changes because the first product was not replaced.
 
@@ -235,11 +235,11 @@ Conditional probability measures the probability of an event happening given tha
 
 Formula:
 
-\[
+$$\
 P(A|B)=\frac{P(A\cap B)}{P(B)}
-\]
+\$$
 
-Provided that \(P(B)>0\).
+Provided that $$\(P(B)>0\)$$.
 
 Business example:
 
