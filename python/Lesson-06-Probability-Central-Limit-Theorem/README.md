@@ -36,15 +36,17 @@ Its value ranges from 0 to 1:
 
 The basic probability formula is:
 
-\[
+$$
+\
 P(A)=\frac{\text{Favourable outcomes}}{\text{Total equally likely outcomes}}
-\]
+\
+$$
 
 For example, when rolling a fair six-sided die:
 
-- Probability of rolling a 3: \(1/6\)
-- Probability of rolling an even number: \(3/6=0.5\)
-- Probability of rolling a number greater than 4: \(2/6\)
+- Probability of rolling a 3: $$\(1/6\)$$
+- Probability of rolling an even number: $$\(3/6=0.5\)$$
+- Probability of rolling a number greater than 4: $$\(2/6\)$$
 
 **Important:** This formula assumes all possible outcomes are equally likely.
 
