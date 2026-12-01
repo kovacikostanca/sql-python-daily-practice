@@ -568,30 +568,30 @@ This is a foundation for:
 
 If the population has:
 
-- Mean \(\mu\)
-- Standard deviation \(\sigma\)
+- Mean $$\(\mu\)$$
+- Standard deviation $$\(\sigma\)$$
 
 Then the sampling distribution of the sample mean has:
 
 **Expected mean:**
 
-\[
+$$\
 E(\bar{X})=\mu
-\]
+\$$
 
 **Standard error:**
 
-\[
+$$\
 SE_{\bar{X}}=\frac{\sigma}{\sqrt{n}}
-\]
+\$$
 
-Where \(n\) is the sample size.
+Where $$\(n\)$$ is the sample size.
 
 In practice, the population standard deviation is often unknown, so we estimate the standard error using the sample standard deviation:
 
-\[
+$$\
 SE_{\bar{X}}\approx\frac{s}{\sqrt{n}}
-\]
+\$$
 
 The two important results are:
 
@@ -731,9 +731,9 @@ The exact behavior depends on the population distribution and sampling condition
 
 Remember:
 
-\[
+$$\
 SE=\frac{\sigma}{\sqrt{n}}
-\]
+\$$
 
 Let's calculate the theoretical standard error for our exponential population.
 
@@ -828,9 +828,9 @@ A customer can purchase either Product A or Product B.
 
 Given:
 
-- \(P(A)=0.40\)
-- \(P(B)=0.30\)
-- \(P(A\cap B)=0.10\)
+- $$\(P(A)=0.40\)$$
+- $$\(P(B)=0.30\)$$
+- $$\(P(A\cap B)=0.10\)$$
 
 Calculate the probability that a customer purchases Product A or Product B.
 
@@ -861,10 +861,10 @@ Use this table:
 
 Calculate:
 
-1. \(P(Purchase)\)
-2. \(P(Purchase|Email)\)
-3. \(P(Email|Purchase)\)
-4. \(P(Purchase|No\ Email)\)
+1. $$\(P(Purchase)\)$$
+2. $$\(P(Purchase|Email)\)$$
+3. $$\(P(Email|Purchase)\)$$
+4. $$\(P(Purchase|No\ Email)\)$$
 
 Explain the difference between questions 2 and 3.
 
