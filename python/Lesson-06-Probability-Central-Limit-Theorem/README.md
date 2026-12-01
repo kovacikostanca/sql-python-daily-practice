@@ -95,9 +95,9 @@ This is called **empirical probability** because it is calculated using observed
 
 The complement of an event is the event not happening.
 
-\[
+$$\
 P(A^c)=1-P(A)
-\]
+\$$
 
 Example:
 
