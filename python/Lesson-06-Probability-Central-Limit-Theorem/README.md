@@ -145,17 +145,17 @@ When rolling one fair die, the events "roll a 1" and "roll a 6" are mutually exc
 
 For independent events:
 
-\[
+$$\
 P(A\cap B)=P(A)\times P(B)
-\]
+\$$
 
 Example:
 
 The probability of getting heads twice when tossing a fair coin twice:
 
-\[
+$$\
 0.5\times0.5=0.25
-\]
+\$$
 
 ```python
 p_heads = 0.5
