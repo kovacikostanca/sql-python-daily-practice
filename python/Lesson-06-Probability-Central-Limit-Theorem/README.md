@@ -279,9 +279,9 @@ Expected results:
 
 Notice that:
 
-\[
+$$\
 P(Purchase|Email)\neq P(Email|Purchase)
-\]
+\$$
 
 The condition matters. These probabilities answer different questions.
 
