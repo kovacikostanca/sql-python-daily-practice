@@ -1091,55 +1091,55 @@ Answer these questions:
 
 **Basic probability**
 
-\[
+$$\
 P(A)=\frac{\text{Favourable outcomes}}{\text{Total equally likely outcomes}}
-\]
+\$$
 
 **Complement rule**
 
-\[
+$$\
 P(A^c)=1-P(A)
-\]
+\$$
 
 **Addition rule**
 
-\[
+$$\
 P(A\cup B)=P(A)+P(B)-P(A\cap B)
-\]
+\$$
 
 **Independent events**
 
-\[
+$$\
 P(A\cap B)=P(A)\times P(B)
-\]
+\$$
 
 **Conditional probability**
 
-\[
+$$\
 P(A|B)=\frac{P(A\cap B)}{P(B)}
-\]
+\$$
 
 **Expected value of a binomial random variable**
 
-\[
+$$\
 E(X)=n\times p
-\]
+\$$
 
 **Standard Error of the Mean**
 
-\[
+$$\
 SE=\frac{\sigma}{\sqrt{n}}
-\]
+\$$
 
 When population standard deviation is unknown:
 
-\[
+$$\
 SE\approx\frac{s}{\sqrt{n}}
-\]
+\$$
 
 ---
 
-# 11. Lesson Completion Checklist
+# Lesson Completion Checklist
 
 Before moving to the next lesson, make sure you can:
 
@@ -1161,7 +1161,7 @@ Before moving to the next lesson, make sure you can:
 
 ---
 
-# 12. What You Should Know as a Data Analyst
+# What You Should Know 
 
 Probability and the Central Limit Theorem are not just mathematical concepts.
 
@@ -1188,7 +1188,7 @@ The goal is not only to calculate probabilities.
 
 ---
 
-# 13. What Comes Next?
+# What Comes Next?
 
 In Lesson 07, we will build on probability and sampling distributions by learning:
 
