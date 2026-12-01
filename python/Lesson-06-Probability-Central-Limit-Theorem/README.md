@@ -125,17 +125,17 @@ Expected result:
 
 The probability of event A or event B occurring is:
 
-\[
+$$\
 P(A\cup B)=P(A)+P(B)-P(A\cap B)
-\]
+\$$
 
 We subtract the overlap so that it is not counted twice.
 
 For mutually exclusive events, which cannot happen at the same time:
 
-\[
+$$\
 P(A\cup B)=P(A)+P(B)
-\]
+\$$
 
 Example:
 
