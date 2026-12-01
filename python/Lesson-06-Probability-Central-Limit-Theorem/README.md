@@ -173,9 +173,9 @@ Expected result:
 
 For dependent events, use conditional probability:
 
-\[
+$$\
 P(A\cap B)=P(A)\times P(B|A)
-\]
+\$$
 
 ---
 
