@@ -32,7 +32,7 @@ sql-python-daily-practice/
 | Pandas (Part 1) | Python | Python Pandas | [View Lesson](https://github.com/kovacikostanca/sql-python-daily-practice/tree/main/python/Lesson-01-Python-Pandas-Part1) |
 | Pandas (Part 2) | Python | Python Pandas | [View Lesson](https://github.com/kovacikostanca/sql-python-daily-practice/tree/main/python/Lesson-03-Python-Pandas-Part2) |
 | Python Basics | Python | Python Basics | [View Lesson](https://github.com/kovacikostanca/sql-python-daily-practice/tree/main/python/Lesson-02-Python-Basics) |
-| Data Cleaning | Python | Python Beginner | [View Lesson](https://github.com/kovacikostanca/sql-python-daily-practice/tree/main/python/Lesson-04-Data Cleaning) |
+| Data Cleaning | Python | Python Beginner | [View Lesson](https://github.com/kovacikostanca/sql-python-daily-practice/tree/main/python/Lesson-04-Data%20Cleaning) |
 
 ## Focus areas
 
