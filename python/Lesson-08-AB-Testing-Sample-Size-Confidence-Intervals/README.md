@@ -73,25 +73,25 @@ Before conducting an experiment, we define two hypotheses.
 
 There is no difference between the conversion rates.
 
-\[
+$$\
 H_0:p_A=p_B
-\]
+\$$
 
 **Alternative hypothesis (H₁):**
 
 There is a difference between the conversion rates.
 
-\[
+$$\
 H_1:p_A\neq p_B
-\]
+\$$
 
 This is a two-sided test.
 
 We can also use a one-sided hypothesis when we have a justified directional question, such as whether B increases conversion:
 
-\[
+$$\
 H_1:p_B>p_A
-\]
+\$$
 
 The choice must be made before examining the results.
 
@@ -101,9 +101,9 @@ The choice must be made before examining the results.
 
 A conversion rate measures the percentage of visitors who complete a desired action.
 
-\[
+$$\
 Conversion\ Rate=\frac{Conversions}{Visitors}
-\]
+\$$
 
 Using our example:
 
@@ -120,13 +120,13 @@ But how much higher?
 
 Absolute lift is the difference between the two conversion rates.
 
-\[
+$$\
 Absolute\ Lift=p_B-p_A
-\]
+\$$
 
-\[
+$$\
 12\%-10\%=2\ percentage\ points
-\]
+\$$
 
 Version B improves conversion by **2 percentage points**.
 
@@ -136,13 +136,13 @@ Important: percentage points and percentages are not the same thing.
 
 Relative lift measures the percentage increase compared with the original conversion rate.
 
-\[
+$$\
 Relative\ Lift=\frac{p_B-p_A}{p_A}\times100
-\]
+\$$
 
-\[
+$$\
 \frac{0.12-0.10}{0.10}\times100=20\%
-\]
+\$$
 
 Version B has a **20% relative increase** in conversion.
 
