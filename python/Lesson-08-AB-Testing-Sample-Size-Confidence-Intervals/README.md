@@ -1,4 +1,4 @@
- 
+
 # Lesson 08: Python - A/B Testing, Sample Size & Confidence Intervals
 
 ## Overview
@@ -293,24 +293,24 @@ This allows us to see the uncertainty around each group's conversion rate.
 
 We are interested in:
 
-\[
+$$\
 p_B-p_A
-\]
+\$$
 
 A confidence interval for this difference directly evaluates whether the observed improvement is compatible with zero.
 
 For a simple approximate unpooled Wald interval:
 
-\[
+$$\
 SE=\sqrt{
 \frac{p_A(1-p_A)}{n_A}+
 \frac{p_B(1-p_B)}{n_B}
 }
-\]
+\$$
 
-\[
+$$\
 CI=(p_B-p_A)\pm1.96\times SE
-\]
+\$$
 
 Python:
 
@@ -389,9 +389,9 @@ It is useful for comparing:
 
 The significance level is usually represented by:
 
-\[
+$$\
 \alpha=0.05
-\]
+\$$
 
 It represents the probability of a Type I error under the null hypothesis, assuming the test assumptions hold.
 
@@ -460,9 +460,9 @@ Our significance level is 0.05.
 
 Since:
 
-\[
+$$\
 0.153>0.05
-\]
+\$$
 
 We fail to reject the null hypothesis.
 
@@ -503,9 +503,9 @@ Suppose our current conversion rate is 10%.
 
 We want to detect an increase to 12%.
 
-\[
+$$\
 MDE=12\%-10\%=2\ percentage\ points
-\]
+\$$
 
 The MDE should represent a business-relevant effect, not just a convenient statistical number.
 
@@ -515,9 +515,9 @@ Power is the probability that a test rejects the null hypothesis when a specifie
 
 For example:
 
-\[
+$$\
 Power=0.80
-\]
+\$$
 
 This means an 80% chance of detecting the specified effect under the assumptions used in the sample-size calculation.
 
@@ -622,9 +622,9 @@ Example:
 
 Our primary metric is purchase conversion rate.
 
-\[
+$$\
 Conversion\ Rate=\frac{Purchases}{Unique\ Visitors}
-\]
+\$$
 
 Choose one primary metric before starting the experiment.
 
@@ -879,9 +879,9 @@ Our p-value is approximately 0.0014.
 
 Since:
 
-\[
+$$\
 0.0014<0.05
-\]
+\$$
 
 We reject the null hypothesis.
 
@@ -984,14 +984,14 @@ Sometimes we compare numerical metrics such as:
 
 For independent group means, a sample-size approximation is:
 
-\[
+$$\
 n\approx
 \frac{
 2(z_{1-\alpha/2}+z_{1-\beta})^2\sigma^2
 }{
 \Delta^2
 }
-\]
+\$$
 
 Where:
 
