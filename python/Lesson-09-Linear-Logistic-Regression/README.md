@@ -4,8 +4,8 @@
 
 In this lesson, we explore two fundamental statistical and machine-learning models used:
 
-1. **Linear Regression** — predicts continuous numerical values.
-2. **Logistic Regression** — predicts the probability of a binary outcome.
+1. **Linear Regression**: predicts continuous numerical values.
+2. **Logistic Regression**: predicts the probability of a binary outcome.
 
 We will use Python, pandas, NumPy, matplotlib and scikit-learn to fit models, interpret coefficients, evaluate performance and understand model assumptions.
 
