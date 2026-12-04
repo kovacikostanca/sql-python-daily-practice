@@ -100,7 +100,7 @@ Examples:
 
 ---
 
-# Part 2 — Linear Regression
+# Part 2 - Linear Regression
 
 ## 3. What Is Linear Regression?
 
